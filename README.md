@@ -71,6 +71,10 @@ With $a_0 = 2\pi$ /rad, $AR \approx 9.3$ and a zero-lift angle of −0.85°, the
 
 The three `.mlx` files are live scripts with explanations and saved results, and they open in MATLAB (tested in R2026b). The `.m` files are the same calculation as plain scripts, so they can also be read on GitHub or run in GNU Octave.
 
+## License
+
+This project is licensed under [CC BY-NC 4.0](LICENSE.md). You can share and adapt the report, the CAD model and the code, as long as you credit the author and do not use them for commercial purposes. Third-party material cited in the report keeps its own license.
+
 ## Author
 
 Asier Álvarez González, now studying Mechatronics Engineering at Mondragon Unibertsitatea.

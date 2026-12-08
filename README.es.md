@@ -71,6 +71,10 @@ Con $a_0 = 2\pi$ /rad, $AR \approx 9{,}3$ y un ángulo de sustentación nula de 
 
 Los tres `.mlx` son live scripts con explicaciones y resultados guardados, y se abren en MATLAB (probados en R2026b). Los `.m` hacen el mismo cálculo como script normal, así que se pueden leer en GitHub o ejecutar en GNU Octave.
 
+## Licencia
+
+Este proyecto tiene licencia [CC BY-NC 4.0](LICENSE.md). Puedes compartir y adaptar el informe, el modelo CAD y el código, siempre que cites al autor y no los uses con fines comerciales. El material de terceros citado en el informe mantiene su propia licencia.
+
 ## Autor
 
 Asier Álvarez González, estudiante de Ingeniería Mecatrónica en Mondragon Unibertsitatea.
