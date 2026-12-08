@@ -14,6 +14,10 @@ Proyecto de investigación de Bachillerato (Astileku Ikastola, Portugalete, 2025
 
 Quedan pendientes la estabilidad longitudinal, la masa real del avión y los ensayos en vuelo.
 
+## Modelo 3D
+
+[`design/flying_wing.stl`](design/flying_wing.stl) es el avión completo en una sola malla, en milímetros (1484 × 557 × 105 mm con los winglets). GitHub lo muestra en un visor 3D: abre el archivo y arrastra para girarlo.
+
 ## Informe
 
 El informe completo está en tres idiomas:

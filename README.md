@@ -14,6 +14,10 @@ Baccalaureate research project (Astileku Ikastola, Portugalete, 2025–2026) by 
 
 Longitudinal stability, the real mass of the aircraft and flight tests are left for future work.
 
+## 3D model
+
+[`design/flying_wing.stl`](design/flying_wing.stl) is the complete aircraft as a single mesh, in millimetres (1484 × 557 × 105 mm with the winglets). GitHub shows it in an interactive 3D viewer: open the file and drag to rotate it.
+
 ## Report
 
 The full report is available in three languages:
