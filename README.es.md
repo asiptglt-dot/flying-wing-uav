@@ -4,6 +4,10 @@ Proyecto de investigación de Bachillerato (Astileku Ikastola, Portugalete, 2025
 
 [Read in English](README.md)
 
+[![Render del ala volante (haz clic para abrir el visor 3D interactivo)](docs/img/render.jpg)](https://a360.co/4tJ0Mno)
+
+**[Abrir el modelo 3D interactivo en el visor de Autodesk](https://a360.co/4tJ0Mno)** (no hace falta cuenta)
+
 ## El avión
 
 - Diseñado en Autodesk Fusion 360 tras varias iteraciones.

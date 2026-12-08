@@ -4,6 +4,10 @@ Baccalaureate research project (Astileku Ikastola, Portugalete, 2025–2026) by 
 
 [Leer en español](README.es.md)
 
+[![Render of the flying wing (click to open the interactive 3D viewer)](docs/img/render.jpg)](https://a360.co/4tJ0Mno)
+
+**[Open the interactive 3D model in the Autodesk viewer](https://a360.co/4tJ0Mno)** (no account needed)
+
 ## The aircraft
 
 - Designed in Autodesk Fusion 360 after several design iterations.
