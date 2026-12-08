@@ -18,6 +18,23 @@ Longitudinal stability, the real mass of the aircraft and flight tests are left 
 
 [`design/flying_wing.stl`](design/flying_wing.stl) is the complete aircraft as a single mesh, in millimetres (1484 × 557 × 105 mm with the winglets). GitHub shows it in an interactive 3D viewer: open the file and drag to rotate it.
 
+[`design/flying_wing_step.zip`](design/flying_wing_step.zip) contains the CAD model in STEP format (AP214), which opens in Fusion, SolidWorks, CATIA, FreeCAD and most other CAD programs. It has the 40 printed parts as separate, named components. Parts ending in `_R` are on the right wing and parts ending in `_L` on the left one. The motor, the propeller and the servos are not included.
+
+| Part | Description |
+|---|---|
+| `Centre_Nose` | Nose of the centre body |
+| `Centre_Body_Upper / Centre_Body_Lower` | Upper and lower halves of the centre body |
+| `Centre_Tail` | Rear end of the centre body |
+| `Wing_Inner, Wing_Mid, Wing_MidOuter, Wing_Outer` | Wing panels, from the root to the tip |
+| `Wing_Joint_Rib` | Solid rib at the joint between two wing panels |
+| `Winglet` | Blended winglet |
+| `Winglet_Pin_1, _2` | Pins that join the winglet to the wing |
+| `Elevon_1, _2, _3` | Elevon segments |
+| `Flap` | Slotted flap |
+| `Flap_Hinge_Arm_1, _2` | Flap hinge arms (1 is the closest to the centre) |
+| `Flap_Mount_Small, Flap_Mount_Large` | Flap mounts |
+| `Servo_Mount, Servo_Cover` | Servo mount and its cover |
+
 ## Report
 
 The full report is available in three languages:

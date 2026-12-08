@@ -18,6 +18,23 @@ Quedan pendientes la estabilidad longitudinal, la masa real del avión y los ens
 
 [`design/flying_wing.stl`](design/flying_wing.stl) es el avión completo en una sola malla, en milímetros (1484 × 557 × 105 mm con los winglets). GitHub lo muestra en un visor 3D: abre el archivo y arrastra para girarlo.
 
+[`design/flying_wing_step.zip`](design/flying_wing_step.zip) contiene el modelo CAD en formato STEP (AP214), que se abre en Fusion, SolidWorks, CATIA, FreeCAD y casi cualquier programa CAD. Lleva las 40 piezas impresas como componentes separados y con nombre. Las piezas que acaban en `_R` son del ala derecha, y las que acaban en `_L`, de la izquierda. No incluye el motor, la hélice ni los servos.
+
+| Pieza | Descripción |
+|---|---|
+| `Centre_Nose` | Punta del cuerpo central |
+| `Centre_Body_Upper / Centre_Body_Lower` | Mitades superior e inferior del cuerpo central |
+| `Centre_Tail` | Parte trasera del cuerpo central |
+| `Wing_Inner, Wing_Mid, Wing_MidOuter, Wing_Outer` | Tramos del ala, de la raíz a la punta |
+| `Wing_Joint_Rib` | Costilla maciza en la unión entre dos tramos del ala |
+| `Winglet` | Winglet integrado |
+| `Winglet_Pin_1, _2` | Pasadores que unen el winglet al ala |
+| `Elevon_1, _2, _3` | Tramos del elevón |
+| `Flap` | Flap ranurado |
+| `Flap_Hinge_Arm_1, _2` | Brazos de bisagra del flap (el 1 es el más cercano al centro) |
+| `Flap_Mount_Small, Flap_Mount_Large` | Soportes del flap |
+| `Servo_Mount, Servo_Cover` | Soporte del servo y su tapa |
+
 ## Informe
 
 El informe completo está en tres idiomas:
