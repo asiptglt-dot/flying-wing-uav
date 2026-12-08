@@ -1,0 +1,51 @@
+# UAV de ala volante
+
+Proyecto de investigación de Bachillerato (Astileku Ikastola, Portugalete, 2025–2026) de Asier Álvarez González. Trata el diseño y la fabricación parcial, mediante impresión 3D, de un UAV de ala volante sin cola inspirado en el B-2 Spirit.
+
+[Read in English](README.md)
+
+## El avión
+
+- Diseñado en Autodesk Fusion 360 tras varias iteraciones.
+- Envergadura de 1,39 m (1,48 m con winglets) y superficie alar de unos 0,21 m².
+- Perfil Boeing Vertol V(1.95)3009-1.25 en las puntas, con secciones más gruesas hacia el centro para alojar la turbina.
+- Turbina con motor eléctrico sin escobillas dentro del ala, elevones, flaps ranurados y winglets integrados.
+- Estructura interna en celosía para ahorrar material al imprimir las piezas en PLA. Se llegaron a imprimir algunas.
+
+Quedan pendientes la estabilidad longitudinal, la masa real del avión y los ensayos en vuelo.
+
+## Informe
+
+El informe completo está en tres idiomas:
+
+| Idioma | Archivo |
+|---|---|
+| Inglés | [UAV_Flying_Wing_EN.pdf](report/UAV_Flying_Wing_EN.pdf) |
+| Español | [UAV_Ala_Volante_ES.pdf](report/UAV_Ala_Volante_ES.pdf) |
+| Chino | [UAV_Feiyi_ZH.pdf](report/UAV_Feiyi_ZH.pdf) |
+
+## Cálculo de la sustentación en MATLAB
+
+El anexo B del informe estima la sustentación del ala con la ecuación clásica
+
+$$L = \tfrac{1}{2}\,\rho\,V^2\,S\,C_L$$
+
+y la fórmula de ala finita de Prandtl, que corrige la pendiente del perfil según el alargamiento del ala:
+
+$$a = \frac{a_0}{1 + \dfrac{a_0}{\pi\,AR}}$$
+
+Con $a_0 = 2\pi$ /rad, $AR \approx 9{,}3$ y un ángulo de sustentación nula de −0,85°, la pendiente del ala sale de unos 5,2 /rad. A 12 m/s y 4° de ángulo de ataque, $C_L \approx 0{,}44$ y la sustentación es de unos 8,0 N (unos 810 g). Como aún no se conoce la masa real del avión, es la sustentación disponible, no una condición de vuelo. El modelo lineal solo vale hasta unos 8°.
+
+![Sustentación frente a la velocidad para varios ángulos de ataque](docs/img/lift_vs_speed_es.png)
+
+| Carpeta | Contenido |
+|---|---|
+| [matlab/es](matlab/es) | `Calculo_Sustentacion_Ala_Volante.mlx` y `sustentacion_simple.m` |
+| [matlab/en](matlab/en) | `Lift_Calculation_Flying_Wing_EN.mlx` y `lift_simple_en.m` |
+| [matlab/zh](matlab/zh) | `Lift_Calculation_Flying_Wing_ZH.mlx` y `lift_simple_zh.m` |
+
+Los tres `.mlx` son live scripts con explicaciones y resultados guardados, y se abren en MATLAB (probados en R2026b). Los `.m` hacen el mismo cálculo como script normal, así que se pueden leer en GitHub o ejecutar en GNU Octave.
+
+## Autor
+
+Asier Álvarez González, estudiante de Ingeniería Mecatrónica en Mondragon Unibertsitatea.
